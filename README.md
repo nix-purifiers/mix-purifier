@@ -2,8 +2,7 @@
 
 mix-purifier keeps Mix's development workflow on locked,
 Nix-resolved dependencies. Use the normal build and test commands in your
-working tree; building the project itself in the Nix sandbox is an
-optional next step.
+working tree.
 
 `mix.lock` records the SHA-256 of every Hex tarball, so Nix fetches each
 package straight from it. `mix-purifier lock` writes
